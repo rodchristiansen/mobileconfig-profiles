@@ -5,15 +5,15 @@
 
 	<key>PayloadDisplayName</key>
 	<!-- Name displayed on the sidebar. Match the name to the .mobileconfig name, keep it simple and short, and CamelCase it. -->
-	<string>StaffEnergySettings</string>
+	<string>AppStorePrefs</string>
 
 	<key>PayloadIdentifier</key>
 	<!-- Match the ending name to the .mobileconfig name, keep it simple, CamelCase it -->
-	<string>ca.ecuad.mactech.StaffEnergySettings</string>
+	<string>ca.ecuad.mactech.AppStorePrefs</string>
 	
 	<key>PayloadUUID</key>
 	<!-- Generate unique UUIDs with uuidgen command in Terminal  -->
-	<string>4E6A0B9E-D3A3-444C-88A9-023F57A86A63</string>
+	<string>FD461A6F-44C4-4233-81DB-2CD7ABF254DF</string>
 	
 	<key>PayloadScope</key>
 	<!-- Choose if its System or User level profile -->
@@ -46,15 +46,15 @@
 		<dict>		
 			<key>PayloadType</key>
 			<!-- Targeted plist for managed settings, no need for .plist extension -->
-			<string>com.apple.ManagedClient.preferences</string>
+			<string>com.apple.appstore</string>
 
 			<key>PayloadIdentifier</key>
 			<!-- This identifier matches the targeted plist name or just repeat profile name, good practive to generate and add a .UUID at the end -->
-			<string>ca.ecuad.mactech.StaffEnergySettings.71F7A654-46FC-46CA-842C-709BBE48273D</string>
+			<string>ca.ecuad.mactech.AppStorePrefs.2864F42F-617E-434E-AEF4-599AB612B510</string>
 
 			<key>PayloadUUID</key>
 			<!-- Generate an UUID with uuidgen command in Terminal  -->
-			<string>2CC07C84-C983-4AA9-96A9-BCD3395D43AF</string>
+			<string>59FD7D26-7FE8-405C-BD21-755FAC88A087</string>
 	
 			<key>PayloadVersion</key>
 			<!-- Do Not Change -->
@@ -65,42 +65,13 @@
 			<true/>
 
 			<!-- Managed Settings sections, as many as you need for that targeted plist -->
-			<key>PayloadContent</key>
-			<dict>
-				<key>com.apple.MCX</key>
-				<dict>
-					<key>Forced</key>
-					<array>
-						<dict>
-							<key>mcx_preference_settings</key>
-							<dict>
-								<key>com.apple.EnergySaver.desktop.Schedule</key>
-								<dict>
-									<key>RepeatingPowerOff</key>
-									<dict>
-										<key>eventtype</key>
-										<string>restart</string>
-										<key>time</key>
-										<integer>240</integer>
-										<key>weekdays</key>
-										<integer>1</integer>
-									</dict>
-									<key>RepeatingPowerOn</key>
-									<dict>
-										<key>eventtype</key>
-										<string>wakepoweron</string>
-										<key>time</key>
-										<integer>1080</integer>
-										<key>weekdays</key>
-										<integer>127</integer>
-									</dict>				
-								</dict>
-							</dict>
-						</dict>
-					</array>
-				</dict>
-			</dict>
-		</dict>	
+			<key>restrict-store-disable-app-adoption</key>
+			<true/>
+			<key>restrict-store-require-admin-to-install</key>
+			<true/>
+			<key>restrict-store-softwareupdate-only</key>
+			<true/>							
+		</dict>
 	</array>
 </dict>
 </plist>
