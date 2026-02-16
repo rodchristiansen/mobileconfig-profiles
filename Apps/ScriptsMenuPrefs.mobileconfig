@@ -7,10 +7,10 @@
 	<string>ScriptsMenuPrefs</string>
 
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.ScriptsMenuPrefs</string>
+	<string>com.example.profiles.ScriptsMenuPrefs</string>
 	
 	<key>PayloadUUID</key>
-	<string>02A8BD4F-1EB7-48F5-8996-AC0D9B8589B7</string>
+	<string>FB0D5F84-4840-42F3-87E0-9AE1253646E9</string>
 	
 	<key>PayloadScope</key>
 	<string>System</string>
@@ -19,7 +19,7 @@
 	<string></string>
 	
 	<key>PayloadOrganization</key>
-	<string>EmilyCarrUniversity</string>
+	<string>ExampleOrganization</string>
 	
 	<key>PayloadRemovalDisallowed</key>
 	<true/>	
@@ -38,7 +38,7 @@
 			<string>com.apple.scriptmenu</string>
 
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.ScriptsMenuPrefs.A1DAC8D7-E4AC-4360-9400-8E2BA45DCC14</string>
+			<string>com.example.profiles.ScriptsMenuPrefs.A1DAC8D7-E4AC-4360-9400-8E2BA45DCC14</string>
 
 			<key>PayloadUUID</key>
 			<string>E80EE4A4-8887-4085-B6C2-CD6EB6ABF374</string>

@@ -7,7 +7,7 @@
 	<string>TextEditPrefs</string>
 
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.TextEditPrefs</string>
+	<string>com.example.profiles.TextEditPrefs</string>
 	
 	<key>PayloadUUID</key>
 	<string>D8CBFA3D-E35B-4468-A4C4-E22D90F77060</string>
@@ -19,7 +19,7 @@
 	<string></string>
 	
 	<key>PayloadOrganization</key>
-	<string>EmilyCarrUniversity</string>
+	<string>ExampleOrganization</string>
 	
 	<key>PayloadRemovalDisallowed</key>
 	<true/>	
@@ -38,7 +38,7 @@
 			<string>com.apple.TextEdit</string>
 
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.com.apple.TextEdit.C0C1EF03-9CCC-47A2-BF24-E685E42BF831</string>
+			<string>com.example.profiles.com.apple.TextEdit.C0C1EF03-9CCC-47A2-BF24-E685E42BF831</string>
 
 			<key>PayloadUUID</key>
 			<string>88E066EE-7B8D-468D-AEB2-B1651B81B7EC</string>

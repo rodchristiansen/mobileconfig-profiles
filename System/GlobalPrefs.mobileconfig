@@ -7,10 +7,10 @@
 	<string>GlobalPrefs</string>
 
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.GlobalPrefs</string>
+	<string>com.example.profiles.GlobalPrefs</string>
 	
 	<key>PayloadUUID</key>
-	<string>54A1935F-5DDB-4FDD-A9FF-B7F33FE67D16</string>
+	<string>11DF1D9D-985C-407E-8242-F74379125DF8</string>
 	
 	<key>PayloadScope</key>
 	<string>System</string>
@@ -19,7 +19,7 @@
 	<string>Sets inches for prints, fast user switching, location preferences</string>
 	
 	<key>PayloadOrganization</key>
-	<string>EmilyCarrUniversity</string>
+	<string>ExampleOrganization</string>
 	
 	<key>PayloadRemovalDisallowed</key>
 	<true/>	
@@ -32,64 +32,57 @@
 
 	<key>PayloadContent</key>
 	<array>
-		<dict>		
+
+		<dict>
 			<key>PayloadType</key>
-			<string>com.apple.ManagedClient.preferences</string>
+			<string>.GlobalPreferences</string>
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.GlobalPrefs.DFF5A79B-8584-4064-A08E-F7FF8FB2F236</string>
+			<string>com.example.profiles.GlobalPrefs.605356C2-9AB4-4765-9CC0-64548D87062D</string>
 			<key>PayloadUUID</key>
-			<string>2DB7C422-4DF3-46AF-8D8D-18C945AE3E3C</string>
+			<string>8E6EE90D-D510-4B33-8CB4-9840980372BC</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
 			<key>PayloadEnabled</key>
+			<true/>			
+
+			<key>AppleLanguages</key>
+			<array>
+				<string>en-CA</string>
+			</array>
+			<key>AppleLocale</key>
+			<string>en_CA</string>
+			<key>AppleMeasurementUnits</key>
+			<string>Inches</string>
+			<key>AppleMetricUnits</key>
+			<false/>
+			<key>Country</key>
+			<string>CA</string>
+			<key>NSNavPanelExpandedStateForSaveMode</key>
 			<true/>
-			<key>PayloadContent</key>
-			<dict>
-				<key>.GlobalPreferences</key>
-				<dict>
-					<key>Forced</key>
-					<array>
-						<dict>
-							<key>mcx_preference_settings</key>
-							<dict>
-	                            				<key>DSDontWriteNetworkStores</key>
-                               					<true/>
-                               					<key>NSDocumentSaveNewDocumentsToCloud</key>
-								<false/>
-								<key>AppleLanguages</key>
-								<array>
-									<string>en</string>
-								</array>
-								<key>AppleLocale</key>
-								<string>en_CA</string>
-								<key>AppleMeasurementUnits</key>
-								<string>Inches</string>
-								<key>AppleMetricUnits</key>
-								<false/>
-								<key>Country</key>
-								<string>CA</string>
-								<key>MultipleSessionEnabled</key>
-								<true/>
-								<key>NSNavPanelExpandedStateForSaveMode</key>
-								<true/>
-								<key>NSNavPanelExpandedStateForSaveMode2</key>
-								<true/>
-								<key>PMPrintingExpandedStateForPrint</key>
-								<true/>
-								<key>PMPrintingExpandedStateForPrint2</key>
-								<true/>
-							</dict>
-						</dict>
-					</array>
-				</dict>
-			</dict>
+			<key>NSNavPanelExpandedStateForSaveMode2</key>
+			<true/>
+			<key>PMPrintingExpandedStateForPrint</key>
+			<true/>
+			<key>PMPrintingExpandedStateForPrint2</key>
+			<true/>
+			<key>com.apple.sound.beep.feedback</key>
+			<integer>1</integer>
+			<key>DSDontWriteNetworkStores</key>
+			<true/>
+			<key>NSDocumentSaveNewDocumentsToCloud</key>
+			<false/>
+			<key>_HIHideMenuBar</key>
+			<false/>
+			<key>CSUIDisable32BitWarning</key>
+			<true/>
+
 		</dict>
 
 		<dict>
 			<key>PayloadType</key>
 			<string>com.apple.TimeMachine</string>
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.GlobalPrefs.053E2803-FD9D-4C21-96EB-4B999639C3F8</string>
+			<string>com.example.profiles.GlobalPrefs.053E2803-FD9D-4C21-96EB-4B999639C3F8</string>
 			<key>PayloadUUID</key>
 			<string>A4DA0D26-C83D-4988-82A2-68D66F0FC1F9</string>
 			<key>PayloadVersion</key>
@@ -101,11 +94,29 @@
 			<true/>
 
 		</dict>
+		
+		<dict>		
+			<key>PayloadType</key>
+			<string>com.apple.ImageCapture.ByHost</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.profiles.ImageCapturePrefs.3D057C22-2DF1-4B27-A5AE-F65F0A3C9E41</string>
+			<key>PayloadUUID</key>
+			<string>EE1C616E-D7DE-4501-803D-3E47CE4AD568</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>PayloadEnabled</key>
+			<true/>
+
+			<key>disableHotPlug</key>
+			<true/>
+						
+		</dict>
+		
 		<dict>
 			<key>PayloadType</key>
 			<string>com.apple.LaunchServices</string>
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.GlobalPrefs.A4B629B7-B56C-4065-B043-1F6A13070D42</string>
+			<string>com.example.profiles.GlobalPrefs.A4B629B7-B56C-4065-B043-1F6A13070D42</string>
 			<key>PayloadUUID</key>
 			<string>71AFB355-8D09-49CC-85EC-124B126AAAA5</string>
 			<key>PayloadVersion</key>
@@ -121,7 +132,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.desktopservices</string>
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.GlobalPrefs.1777D924-1B6C-41C8-B504-E6BEEC381E68</string>
+			<string>com.example.profiles.GlobalPrefs.1777D924-1B6C-41C8-B504-E6BEEC381E68</string>
 			<key>PayloadUUID</key>
 			<string>050AE37B-BB97-465C-A658-62B9452A5DDE</string>
 			<key>PayloadVersion</key>
@@ -137,7 +148,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.ActivityMonitor</string>
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.GlobalPrefs.375E3034-FF71-4030-A255-E9C80733B7B5</string>
+			<string>com.example.profiles.GlobalPrefs.375E3034-FF71-4030-A255-E9C80733B7B5</string>
 			<key>PayloadUUID</key>
 			<string>1C2AD52E-E057-4C12-859C-258055204178</string>
 			<key>PayloadVersion</key>

@@ -5,64 +5,34 @@
 	<key>PayloadContent</key>
 	<array>
 		<dict>
-			<key>PayloadContent</key>
-			<dict>
-				<key>com.apple.SetupAssistant</key>
-				<dict>
-					<key>Forced</key>
-					<array>
-						<dict>
-							<key>mcx_preference_settings</key>
-							<dict>
-								<key>DidSeeCloudSetup</key>
-								<true/>
-								<key>DidSeeSiriSetup</key>
-								<true/>
-								<key>DidSeeSyncSetup</key>
-								<false/>
-								<key>DidSeeSyncSetup2</key>
-								<false/>
-								<key>DidSeeiCloudSecuritySetup</key>
-								<true/>
-								<key>GestureMovieSeen</key>
-								<string>none</string>
-								<key>LastSeenBuddyBuildVersion</key>
-								<string>16A323</string>
-								<key>LastSeenCloudProductVersion</key>
-								<string>10.12</string>
-								<key>LastSeenSyncProductVersion</key>
-								<string>10.12</string>
-								<key>RunNonInteractive</key>
-								<false/>
-								<key>ShowKeychainSyncBuddyAtLogin</key>
-								<false/>
-								<key>SkipFirstLoginOptimization</key>
-								<false/>
-							</dict>
-						</dict>
-					</array>
-				</dict>
-			</dict>
-			<key>PayloadEnabled</key>
-			<true/>
-			<key>PayloadIdentifier</key>		
-			<string>MCXToProfile.3fe0b815-4d18-402b-96f7-8792b44ae66c.alacarte.customsettings.c08c7d74-66f9-4b4d-8d96-8552537da2b5</string>
+			<key>PayloadDisplayName</key>
+			<string>Setup Assistant</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.profiles.SetupAssistant.managed.9687B6FC-25A5-4268-AABD-DAF7448379C6</string>
 			<key>PayloadType</key>
-			<string>com.apple.ManagedClient.preferences</string>
+			<string>com.apple.SetupAssistant.managed</string>
 			<key>PayloadUUID</key>
-			<string>c08c7d74-66f9-4b4d-8d96-8552537da2b5</string>
+			<string>9687B6FC-25A5-4268-AABD-DAF7448379C6</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
+			<key>SkipSetupItems</key>
+			<array>
+				<string>iCloudDiagnostics</string>
+				<string>iCloudStorage</string>
+				<string>Privacy</string>
+				<string>Siri</string>
+				<string>AppleID</string>
+				<string>ScreenTime</string>
+				<string>Welcome</string>
+			</array>
 		</dict>
 	</array>
-	<key>PayloadDescription</key>
-	<string></string>
 	<key>PayloadDisplayName</key>
 	<string>SetupAssistant</string>
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.SetupAssistant</string>
+	<string>com.example.profiles.AssignedSetupAssistant</string>
 	<key>PayloadOrganization</key>
-	<string>EmilyCarrUniversity</string>
+	<string>ExampleOrganization</string>
 	<key>PayloadRemovalDisallowed</key>
 	<true/>
 	<key>PayloadScope</key>
@@ -70,7 +40,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>3fe0b815-4d18-402b-96f7-8792b44ae66c</string>
+	<string>01D62563-E411-4B9B-A1C4-435F549CA4BC</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>

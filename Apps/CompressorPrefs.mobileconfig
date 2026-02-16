@@ -2,64 +2,133 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-
-	<key>PayloadDisplayName</key>
+    <key>PayloadDisplayName</key>
 	<string>CompressorPrefs</string>
-
+	
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.CompressorPrefs</string>
+	<string>com.example.profiles.CompressorPrefs</string>
 	
 	<key>PayloadUUID</key>
-	<string>C489E4DB-2DB4-4D7F-96CD-74FE0BE6B79F</string>
-	
-	<key>PayloadScope</key>
+	<string>166BBD7A-931C-41BA-B851-5C894B58B692</string>
+
+    <key>PayloadScope</key>
 	<string>System</string>
-	
-	<key>PayloadDescription</key>
-	<string></string>
-	
+
 	<key>PayloadOrganization</key>
-	<string>EmilyCarrUniversity</string>
-	
-	<key>PayloadRemovalDisallowed</key>
-	<true/>	
-	
-	<key>PayloadVersion</key>
-	<integer>1</integer>
-	
+	<string>ExampleOrganization</string>
+
 	<key>PayloadType</key>
 	<string>Configuration</string>
 
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	
 	<key>PayloadContent</key>
 	<array>
-
-		<dict>		
-			<key>PayloadType</key>
-			<string>com.apple.Compressor</string>
-
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>CompressorPrefs</string>
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.CompressorPrefs.F3463A19-6973-4D38-A8CF-4357B8DCC459</string>
-
+			<string>FBDD753A-DA6F-46CD-928C-6E23B1828A37</string>
+			<key>PayloadOrganization</key>
+			<string>ExampleOrganization</string>
+			<key>PayloadType</key>
+			<string>com.apple.TCC.configuration-profile-policy</string>
 			<key>PayloadUUID</key>
-			<string>2F2655DA-856E-4470-9D3F-DD0695AC379B</string>
-	
+			<string>B39831B4-2710-4718-AB2F-111B728CAFC7</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
-		
 			<key>PayloadEnabled</key>
 			<true/>
-
-			<key>LKLastWhatsNewVersionDisplayed</key>
-			<integer>1</integer>	
-			
-			<key>LKWhatsNewDisplayedForAppVersion</key>
+			<key>Services</key>
 			<dict>
-				<key>4.4.4</key>
-				<true/>
+				<key>SystemPolicyDesktopFolder</key>
+				<array>
+					<dict>
+				    	<key>Allowed</key>
+				    	<true/>
+				    	<key>CodeRequirement</key>
+                            <string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple) and identifier "com.apple.Compressor"</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.apple.Compressor</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+					</dict>
+				</array>
+				<key>SystemPolicyDocumentsFolder</key>
+				<array>
+					<dict>
+				    	<key>Allowed</key>
+				    	<true/>
+				    	<key>CodeRequirement</key>
+                            <string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple) and identifier "com.apple.Compressor"</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.apple.Compressor</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+					</dict>
+				</array>
+				<key>SystemPolicyDownloadsFolder</key>
+				<array>
+					<dict>
+				    	<key>Allowed</key>
+				    	<true/>
+				    	<key>CodeRequirement</key>
+                            <string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple) and identifier "com.apple.Compressor"</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.apple.Compressor</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+					</dict>
+				</array>
+				<key>SystemPolicyNetworkVolumes</key>
+				<array>
+					<dict>
+				    	<key>Allowed</key>
+				    	<true/>
+				    	<key>CodeRequirement</key>
+                            <string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple) and identifier "com.apple.Compressor"</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.apple.Compressor</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+					</dict>
+				</array>
+				<key>SystemPolicyRemovableVolumes</key>
+				<array>
+					<dict>
+				    	<key>Allowed</key>
+				    	<true/>
+				    	<key>CodeRequirement</key>
+                            <string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple) and identifier "com.apple.Compressor"</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.apple.Compressor</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+					</dict>
+				</array>
 			</dict>
-									
 		</dict>
-
 	</array>
 </dict>
 </plist>

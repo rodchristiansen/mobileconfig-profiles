@@ -7,10 +7,10 @@
 	<string>PreviewPrefs</string>
 
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.PreviewPrefs</string>
+	<string>com.example.profiles.PreviewPrefs</string>
 	
 	<key>PayloadUUID</key>
-	<string>C290252F-C602-4DB8-8F97-630172281F1F</string>
+	<string>DB0F66EA-DB94-4DE2-9BBB-9BFC23F68330</string>
 	
 	<key>PayloadScope</key>
 	<string>System</string>
@@ -19,7 +19,7 @@
 	<string></string>
 	
 	<key>PayloadOrganization</key>
-	<string>EmilyCarrUniversity</string>
+	<string>ExampleOrganization</string>
 	
 	<key>PayloadRemovalDisallowed</key>
 	<true/>	
@@ -38,7 +38,7 @@
 			<string>com.apple.Preview</string>
 
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.PreviewPrefs.2C0E5080-F782-46A2-A786-182F5D70F6FB</string>
+			<string>com.example.profiles.PreviewPrefs.2C0E5080-F782-46A2-A786-182F5D70F6FB</string>
 
 			<key>PayloadUUID</key>
 			<string>CC45FD49-BE85-422C-BB17-F4C8088ACD36</string>
