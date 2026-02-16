@@ -7,10 +7,10 @@
 	<string>NewsPrefs</string>
 
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.NewsPrefs</string>
+	<string>com.example.profiles.NewsPrefs</string>
 	
 	<key>PayloadUUID</key>
-	<string>637AEA9C-D556-47AB-A6F4-D2E0DE4D201F</string>
+	<string>7A8D5E4E-EAE0-4440-A9E4-6FE7EE92642C</string>
 	
 	<key>PayloadScope</key>
 	<string>System</string>
@@ -19,7 +19,7 @@
 	<string></string>
 	
 	<key>PayloadOrganization</key>
-	<string>ExampleOrgUniversity</string>
+	<string>ExampleOrganization</string>
 	
 	<key>PayloadRemovalDisallowed</key>
 	<true/>	
@@ -38,7 +38,7 @@
 			<string>com.apple.news</string>
 
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.NewsPrefs.BB6E5B75-06AD-4EE2-AF98-71C91EBADC2C</string>
+			<string>com.example.profiles.NewsPrefs.BB6E5B75-06AD-4EE2-AF98-71C91EBADC2C</string>
 
 			<key>PayloadUUID</key>
 			<string>B49D5FAB-BE2B-4400-AE9F-EFAFE4368E4A</string>
@@ -51,6 +51,7 @@
 
 			<key>onboarding_completed</key>
 			<true/>
+			
 		</dict>		
 	</array>
 </dict>

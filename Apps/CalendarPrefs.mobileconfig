@@ -7,10 +7,10 @@
 	<string>CalendarPrefs</string>
 
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.CalendarPrefs</string>
+	<string>com.example.profiles.CalendarPrefs</string>
 	
 	<key>PayloadUUID</key>
-	<string>A7BBF1FD-D802-4F4D-90EB-11DF0F16292B</string>
+	<string>DB19F24C-31A0-4D8E-83FD-28FF4A5CAB65</string>
 	
 	<key>PayloadScope</key>
 	<string>System</string>
@@ -19,7 +19,7 @@
 	<string></string>
 	
 	<key>PayloadOrganization</key>
-	<string>ExampleOrgUniversity</string>
+	<string>ExampleOrganization</string>
 	
 	<key>PayloadRemovalDisallowed</key>
 	<true/>	
@@ -38,7 +38,7 @@
 			<string>com.apple.iCal</string>
 
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.CalendarPrefs.45664417-F8D9-4919-92B1-370C3D80E76E</string>
+			<string>com.example.profiles.CalendarPrefs.45664417-F8D9-4919-92B1-370C3D80E76E</string>
 
 			<key>PayloadUUID</key>
 			<string>463F3464-04D3-40BA-B27A-73AB3CA70537</string>
@@ -48,11 +48,12 @@
 		
 			<key>PayloadEnabled</key>
 			<true/>
-
-			<key>ViewModelMigrated</key>
-			<integer>1</integer>
+			
 			<key>privacyPaneHasBeenAcknowledged</key>
-			<true/>		
+			<integer>4</integer>
+			<key>TimeZone support enabled</key>
+			<true/>
+			
 		</dict>
 	
 	</array>

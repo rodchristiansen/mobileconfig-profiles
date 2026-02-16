@@ -8,7 +8,7 @@
 			<key>PayloadType</key>
 			<string>com.apple.mail-shared</string>
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.MailPrefs.367CA585-8C64-4496-BC0C-AC4F8AC74603</string>
+			<string>com.example.profiles.MailPrefs.367CA585-8C64-4496-BC0C-AC4F8AC74603</string>
 			<key>PayloadUUID</key>
 			<string>22A8C863-7F68-4549-A970-42ADA400DC21</string>	
 			<key>PayloadVersion</key>
@@ -17,16 +17,16 @@
 			<true/>
 			<key>AddressDisplayMode</key>
 			<integer>3</integer>
-		</dict>		
+		</dict>
 	</array>
 	<key>PayloadDescription</key>
-	<string>Sets address field to display destination email for better user clarity.</string>
+	<string>Sets address field to display destination email for better user clarity and enables Mail Privacy settings.</string>
 	<key>PayloadDisplayName</key>
 	<string>MailPrefs</string>
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.MailPrefs</string>
+	<string>com.example.profiles.MailPrefs</string>
 	<key>PayloadOrganization</key>
-	<string>ExampleOrgUniversity</string>
+	<string>ExampleOrganization</string>
 	<key>PayloadRemovalDisallowed</key>
 	<true/>
 	<key>PayloadScope</key>
@@ -34,7 +34,7 @@
 	<key>PayloadType</key>
 	<string>Configuration</string>
 	<key>PayloadUUID</key>
-	<string>376bf186-66c2-4b96-b557-d7c8fb52b51d</string>
+	<string>397B870D-36DE-474F-BC51-9E13533EA492</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>

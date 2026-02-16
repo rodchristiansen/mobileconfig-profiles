@@ -1,61 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-
-	<key>PayloadDisplayName</key>
-	<string>AppStorePrefs</string>
-
-	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.AppStorePrefs</string>
-	
-	<key>PayloadUUID</key>
-	<string>FD461A6F-44C4-4233-81DB-2CD7ABF254DF</string>
-	
-	<key>PayloadScope</key>
-	<string>System</string>
-	
-	<key>PayloadDescription</key>
-	<string></string>
-	
-	<key>PayloadOrganization</key>
-	<string>ExampleOrgUniversity</string>
-	
-	<key>PayloadRemovalDisallowed</key>
-	<true/>	
-	
-	<key>PayloadVersion</key>
-	<integer>1</integer>
-	
-	<key>PayloadType</key>
-	<string>Configuration</string>
-
-	<key>PayloadContent</key>
-	<array>
-
-		<dict>		
-			<key>PayloadType</key>
-			<string>com.apple.appstore</string>
-
-			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.AppStorePrefs.2864F42F-617E-434E-AEF4-599AB612B510</string>
-
-			<key>PayloadUUID</key>
-			<string>59FD7D26-7FE8-405C-BD21-755FAC88A087</string>
-	
-			<key>PayloadVersion</key>
-			<integer>1</integer>
-		
-			<key>PayloadEnabled</key>
-			<true/>
-
-			<key>restrict-store-disable-app-adoption</key>
-			<true/>
-			<key>restrict-store-require-admin-to-install</key>
-			<true/>
-			<key>restrict-store-softwareupdate-only</key>
-			<true/>							
-		</dict>
-	</array>
-</dict>
-</plist>
+<?xml version="1.0" encoding="utf-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict>	<key>PayloadDisplayName</key>	<string>AppStorePrefs</string>	<key>PayloadIdentifier</key>	<string>com.example.profiles.AppStorePrefs</string>		<key>PayloadUUID</key>	<string>3DC919B9-D25F-4B8A-99F7-744A5F388DF5</string>		<key>PayloadScope</key>	<string>System</string>		<key>PayloadDescription</key>	<string></string>		<key>PayloadOrganization</key>	<string>ExampleOrganization</string>		<key>PayloadRemovalDisallowed</key>	<true/>			<key>PayloadVersion</key>	<integer>1</integer>		<key>PayloadType</key>	<string>Configuration</string>	<key>PayloadContent</key>	<array>		<dict>					<key>PayloadType</key>			<string>com.apple.appstore</string>			<key>PayloadIdentifier</key>			<string>com.example.profiles.AppStorePrefs.0641B2B6-17C4-4A23-85D3-6E1F643F6B70</string>			<key>PayloadUUID</key>			<string>FA5EF31E-FA42-47D8-8614-BBAA1D70BA18</string>				<key>PayloadVersion</key>			<integer>1</integer>					<key>PayloadEnabled</key>			<true/>						<key>AutoPlayVideoSetting</key>			<string>off</string>					</dict>		</array></dict></plist>

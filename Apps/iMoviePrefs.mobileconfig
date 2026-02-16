@@ -2,61 +2,162 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-
-	<key>PayloadDisplayName</key>
+    <key>PayloadDisplayName</key>
 	<string>iMoviePrefs</string>
-
+	
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.iMoviePrefs</string>
+	<string>com.example.profiles.iMoviePrefs</string>
 	
 	<key>PayloadUUID</key>
-	<string>672DFA31-75A2-4929-B895-221541B15358</string>
-	
-	<key>PayloadScope</key>
+	<string>51ECD5BD-00E4-415E-BA09-C50390BB96EE</string>
+
+    <key>PayloadScope</key>
 	<string>System</string>
-	
-	<key>PayloadDescription</key>
-	<string></string>
-	
+
 	<key>PayloadOrganization</key>
-	<string>ExampleOrgUniversity</string>
-	
-	<key>PayloadRemovalDisallowed</key>
-	<true/>	
-	
-	<key>PayloadVersion</key>
-	<integer>1</integer>
-	
+	<string>ExampleOrganization</string>
+
 	<key>PayloadType</key>
 	<string>Configuration</string>
 
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	
 	<key>PayloadContent</key>
 	<array>
-
-		<dict>		
-			<key>PayloadType</key>
-			<string>com.apple.iMovieApp</string>
-
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>iMoviePrefs</string>
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.iMovieApp.E7437590-9049-4BBF-B324-188AD06FBACA</string>
-
+			<string>35DB775D-394F-426B-96E6-AC75B25E9C63</string>
+			<key>PayloadOrganization</key>
+			<string>ExampleOrganization</string>
+			<key>PayloadType</key>
+			<string>com.apple.TCC.configuration-profile-policy</string>
 			<key>PayloadUUID</key>
-			<string>CAC48656-1EE9-4F54-966F-825C514C3C60</string>
-	
+			<string>35B33CF0-864E-4CF2-AD74-31992D7A830F</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
-		
 			<key>PayloadEnabled</key>
 			<true/>
-
-			<key>showWelcomeScreenAtStartup</key>
-			<string>0</string>
-			<key>showWhatsNewScreenAtStartup</key>
-			<string>0</string>		
-			<key>LKLastWelcomeVersionDisplayed</key>
-			<integer>2</integer>
-			<key>LKLastWhatsNewVersionDisplayed</key>
-			<integer>2</integer>
+			<key>Services</key>
+			<dict>
+				<key>MediaLibrary</key>
+				<array>
+					<dict>
+						<key>Allowed</key>
+						<true/>
+						<key>CodeRequirement</key>
+						<string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = K36BKF7T3D) and identifier "com.apple.iMovieApp"</string>
+						<key>Comment</key>
+						<string></string>
+						<key>Identifier</key>
+						<string>com.apple.iMovieApp</string>
+						<key>IdentifierType</key>
+						<string>bundleID</string>
+					</dict>
+				</array>
+				<key>Photos</key>
+				<array>
+					<dict>
+						<key>Allowed</key>
+						<true/>
+						<key>CodeRequirement</key>
+						<string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = K36BKF7T3D) and identifier "com.apple.iMovieApp"</string>
+						<key>Comment</key>
+						<string></string>
+						<key>Identifier</key>
+						<string>com.apple.iMovieApp</string>
+						<key>IdentifierType</key>
+						<string>bundleID</string>
+					</dict>	
+				</array>	
+				<key>SystemPolicyDesktopFolder</key>
+				<array>
+					<dict>
+				    	<key>Allowed</key>
+				    	<true/>
+				    	<key>CodeRequirement</key>
+                        	<string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple) and identifier "com.apple.iMovieApp"</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.apple.iMovieApp</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+					</dict>
+				</array>
+				<key>SystemPolicyDocumentsFolder</key>
+				<array>
+					<dict>
+				    	<key>Allowed</key>
+				    	<true/>
+				    	<key>CodeRequirement</key>
+                            <string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple) and identifier "com.apple.iMovieApp"</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.apple.iMovieApp</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+					</dict>
+				</array>
+				<key>SystemPolicyDownloadsFolder</key>
+				<array>
+					<dict>
+				    	<key>Allowed</key>
+				    	<true/>
+				    	<key>CodeRequirement</key>
+                            <string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple) and identifier "com.apple.iMovieApp"</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.apple.iMovieApp</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+					</dict>
+				</array>
+				<key>SystemPolicyNetworkVolumes</key>
+				<array>
+					<dict>
+				    	<key>Allowed</key>
+				    	<true/>
+				    	<key>CodeRequirement</key>
+                            <string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple) and identifier "com.apple.iMovieApp"</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.apple.iMovieApp</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+					</dict>
+				</array>
+				<key>SystemPolicyRemovableVolumes</key>
+				<array>
+					<dict>
+				    	<key>Allowed</key>
+				    	<true/>
+				    	<key>CodeRequirement</key>
+                            <string>(anchor apple generic and certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or anchor apple) and identifier "com.apple.iMovieApp"</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.apple.iMovieApp</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+					</dict>
+				</array>
+			</dict>
 		</dict>
 	</array>
 </dict>

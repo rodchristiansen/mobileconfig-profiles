@@ -15,21 +15,40 @@
 			<integer>1</integer>
 			<key>Services</key>
 			<dict>
-				<key>SystemPolicyAppData</key>
+				<key>SystemPolicyAllFiles</key>
 				<array>
 					<dict>
 						<key>Allowed</key>
 						<true/>
-						<key>Authorization</key>
-						<string>Allow</string>
 						<key>CodeRequirement</key>
 						<string>anchor apple generic and identifier "io.macadmins.Outset" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T4SK8ZXCXG)</string>
+						<key>Comment</key>
+						<string></string>
 						<key>Identifier</key>
 						<string>io.macadmins.Outset</string>
 						<key>IdentifierType</key>
 						<string>bundleID</string>
-						<key>StaticCode</key>
-						<false/>
+					</dict>
+				</array>
+				<key>AppleEvents</key>
+				<array>
+					<dict>
+						<key>AEReceiverCodeRequirement</key>
+						<string>identifier "com.apple.systemevents" and anchor apple</string>
+						<key>AEReceiverIdentifier</key>
+						<string>com.apple.systemevents</string>
+						<key>AEReceiverIdentifierType</key>
+						<string>bundleID</string>
+						<key>Authorization</key>
+						<string>Allow</string>
+						<key>CodeRequirement</key>
+						<string>anchor apple generic and identifier "io.macadmins.Outset" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = T4SK8ZXCXG)</string>
+						<key>Comment</key>
+						<string></string>
+						<key>Identifier</key>
+						<string>io.macadmins.Outset</string>
+						<key>IdentifierType</key>
+						<string>bundleID</string>
 					</dict>
 				</array>
 			</dict>
@@ -38,11 +57,13 @@
 	<key>PayloadDisplayName</key>
 	<string>OutsetPrefs</string>
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.macadmin.OutsetPrefs</string>
+	<string>com.example.profiles.OutsetPrefs</string>
 	<key>PayloadType</key>
 	<string>Configuration</string>
+	<key>PayloadScope</key>
+	<string>System</string>
 	<key>PayloadUUID</key>
-	<string>F939A893-9A75-45B6-AEA0-CFB0728479B8</string>
+	<string>4C6318B3-DA27-423E-89FE-B60057B30FC4</string>
 	<key>PayloadVersion</key>
 	<integer>1</integer>
 </dict>

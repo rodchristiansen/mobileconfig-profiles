@@ -7,10 +7,10 @@
 	<string>VLCprefs</string>
 
 	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.VLCprefs</string>
+	<string>com.example.profiles.VLCprefs</string>
 	
 	<key>PayloadUUID</key>
-	<string>7C06AE09-7DA6-45C6-BF27-BBCA7B4A6ACF</string>
+	<string>92C77C42-DAE0-45D6-A64D-59F2086C1BF0</string>
 	
 	<key>PayloadScope</key>
 	<string>System</string>
@@ -19,7 +19,7 @@
 	<string>Turns off VLC firstboot screen and auto-update</string>
 	
 	<key>PayloadOrganization</key>
-	<string>ExampleOrgUniversity</string>
+	<string>ExampleOrganization</string>
 	
 	<key>PayloadRemovalDisallowed</key>
 	<true/>	
@@ -38,7 +38,7 @@
 			<string>org.videolan.vlc</string>
 
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.VLCprefs.1A4B1F8D-B2C7-49AB-8C13-2F9FD8D0A866</string>
+			<string>com.example.profiles.VLCprefs.1A4B1F8D-B2C7-49AB-8C13-2F9FD8D0A866</string>
 
 			<key>PayloadUUID</key>
 			<string>D7B86360-2E7D-41D5-AE8A-36A8046EFCE8</string>
@@ -56,9 +56,9 @@
 			<key>SUSendProfileInfo</key>
 			<false/>
 			<key>VLCFirstRun</key>
-			<date>2016-06-14T18:15:22Z</date>
+			<date>2021-02-04T07:52:48Z</date>
 			<key>VLCPreferencesVersion</key>
-			<integer>3</integer>
+			<integer>4</integer>
 		</dict>
 	
 	</array>

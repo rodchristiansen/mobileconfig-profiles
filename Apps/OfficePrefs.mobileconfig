@@ -2,222 +2,399 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-
-	<key>PayloadDisplayName</key>
-	<string>OfficePrefs</string>
-
-	<key>PayloadIdentifier</key>
-	<string>ca.ecuad.mactech.OfficePrefs</string>
-	
-	<key>PayloadUUID</key>
-	<string>8F837D58-2537-48A3-A02D-12955832BD17</string>
-	
-	<key>PayloadScope</key>
-	<string>System</string>
-	
-	<key>PayloadDescription</key>
-	<string></string>
-	
-	<key>PayloadOrganization</key>
-	<string>ExampleOrgUniversity</string>
-	
-	<key>PayloadRemovalDisallowed</key>
-	<true/>	
-	
-	<key>PayloadVersion</key>
-	<integer>1</integer>
-	
-	<key>PayloadType</key>
-	<string>Configuration</string>
-
 	<key>PayloadContent</key>
 	<array>
-
-		<dict>		
+		<dict>
+			<key>DefaultsToLocalOpenSave</key>
+			<true/>
+			<key>HasUserSeenEnterpriseFREDialog</key>
+			<true/>
+			<key>InstallAutoUpdate</key>
+			<false/>
+			<key>InstallOneDrive</key>
+			<false/>
+			<key>InstallOneNote</key>
+			<false/>
+			<key>InstallOutlook</key>
+			<false/>
+			<key>InstallTeams</key>
+			<false/>
+			<key>PayloadDisplayName</key>
+			<string>Microsoft Office</string>
+			<key>PayloadIdentifier</key>
+			<string>com.microsoft.office</string>
+			<key>PayloadType</key>
+			<string>com.microsoft.office</string>
+			<key>PayloadUUID</key>
+			<string>EFC9447B-49C9-4FAF-9039-072727D03E57</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>TermsAccepted1809</key>
+			<true/>
+			<key>VisualBasicEntirelyDisabled</key>
+			<false/>
+		</dict>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Microsoft Excel</string>
+			<key>PayloadIdentifier</key>
+			<string>com.microsoft.Excel</string>
 			<key>PayloadType</key>
 			<string>com.microsoft.Excel</string>
-			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.ExcelPrefs.49F5465E-1EE1-48B2-BEAA-FED739E318DB</string>
 			<key>PayloadUUID</key>
-			<string>F81391F8-4A4B-4475-8A49-6D12A11C5785</string>	
+			<string>555617C1-2B4A-433E-BFD3-20221B7B9767</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
-			<key>PayloadEnabled</key>
+			<key>SendCrashReportsEvenWithTelemetryDisabled</key>
+			<false/>
+			<key>kFREEnterpriseTelemetryInfoKey</key>
 			<true/>
-
-			<key>DefaultsToLocalOpenSave</key>
-			<true/>
+			<key>kFRETelemetryConsentKey</key>
+			<false/>
 			<key>kSubUIAppCompletedFirstRunSetup1507</key>
 			<true/>
-			<key>OUIWhatsNewLastShownLink</key>
-			<string>624954</string>
-			<key>SendAllTelemetryEnabled</key>
-			<false/>	
-						
 		</dict>
-		
-		<dict>		
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Microsoft PowerPoint</string>
+			<key>PayloadIdentifier</key>
+			<string>com.microsoft.Powerpoint</string>
 			<key>PayloadType</key>
-			<string>com.microsoft.PowerPoint</string>
-			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.PowerPointPrefs.6F849A5F-31F1-4596-BB34-B47A6973F5A5</string>
+			<string>com.microsoft.Powerpoint</string>
 			<key>PayloadUUID</key>
-			<string>12D2E65E-02E4-4806-B0A4-F82FB82CC891</string>	
+			<string>98DD9CC2-43FD-4D5D-AAC7-805321D5D6A9</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
-			<key>PayloadEnabled</key>
+			<key>SendCrashReportsEvenWithTelemetryDisabled</key>
+			<false/>
+			<key>kFREEnterpriseTelemetryInfoKey</key>
 			<true/>
-
-			<key>DefaultsToLocalOpenSave</key>
-			<true/>
+			<key>kFRETelemetryConsentKey</key>
+			<false/>
 			<key>kSubUIAppCompletedFirstRunSetup1507</key>
 			<true/>
-			<key>OUIWhatsNewLastShownLink</key>
-			<integer>624953</integer>
-			<key>SendAllTelemetryEnabled</key>
-			<false/>	
-							
 		</dict>
-
-		<dict>		
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Microsoft Word</string>
+			<key>PayloadIdentifier</key>
+			<string>com.microsoft.Word</string>
 			<key>PayloadType</key>
 			<string>com.microsoft.Word</string>
-			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.WordPrefs.7D646E85-39ED-4690-B83A-54A10B989575</string>
 			<key>PayloadUUID</key>
-			<string>208BD78E-7840-45F0-89E0-B93B70E7EB50</string>	
+			<string>BE369413-5106-4921-8D4D-D1C91E837F24</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
-			<key>PayloadEnabled</key>
-			<true/>
-
-			<key>DefaultsToLocalOpenSave</key>
-			<true/>
-			<key>kSubUIAppCompletedFirstRunSetup1507</key>
-			<true/>
-			<key>OUIWhatsNewLastShownLink</key>
-			<integer>624953</integer>
-			<key>SendAllTelemetryEnabled</key>
+			<key>SendCrashReportsEvenWithTelemetryDisabled</key>
 			<false/>
-								
-		</dict>
-	
-		<dict>		
-			<key>PayloadType</key>
-			<string>com.microsoft.Outlook</string>
-			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.OutlookPrefs.E623092C-4D30-4B9F-B990-3BF0C0D3B4CA</string>
-			<key>PayloadUUID</key>
-			<string>6F2DDC54-C695-43E2-9992-058FB497E7DB</string>	
-			<key>PayloadVersion</key>
-			<integer>1</integer>
-			<key>PayloadEnabled</key>
+			<key>kFREEnterpriseTelemetryInfoKey</key>
 			<true/>
-
-			<key>FirstRunExperienceCompletedO15</key>
-			<true/>
+			<key>kFRETelemetryConsentKey</key>
+			<false/>
 			<key>kSubUIAppCompletedFirstRunSetup1507</key>
 			<true/>
-			<key>OUIWhatsNewLastShownLink</key>
-			<integer>624956</integer>
-			<key>SendAllTelemetryEnabled</key>
-			<false/>	
-							
 		</dict>
-			
-		<dict>		
-			<key>PayloadType</key>
-			<string>com.microsoft.autoupdate2</string>
-			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.OfficeUpdatePrefs.26B05B21-AA3B-4825-8016-FE497AF8820D</string>
-			<key>PayloadUUID</key>
-			<string>4581E73A-9C81-4D22-9508-9526D21C381D</string>	
-			<key>PayloadVersion</key>
-			<integer>1</integer>
-			<key>PayloadEnabled</key>
+		<dict>
+			<key>AcknowledgedDataCollectionPolicy</key>
+			<string>RequiredDataOnly</string>
+			<key>DisableInsiderCheckbox</key>
 			<true/>
-
-			<key>Applications</key>
-			<dict>
-				<key>/Applications/Microsoft Excel.app</key>
-				<dict>
-					<key>Application ID</key>
-					<string>XCEL15</string>
-					<key>LCID</key>
-					<integer>1033</integer>
-				</dict>
-				<key>/Applications/Microsoft OneNote.app</key>
-				<dict>
-					<key>Application ID</key>
-					<string>ONMC15</string>
-					<key>LCID</key>
-					<integer>1033</integer>
-				</dict>
-				<key>/Applications/Microsoft Outlook.app</key>
-				<dict>
-					<key>Application ID</key>
-					<string>OPIM15</string>
-					<key>LCID</key>
-					<integer>1033</integer>
-				</dict>
-				<key>/Applications/Microsoft PowerPoint.app</key>
-				<dict>
-					<key>Application ID</key>
-					<string>PPT315</string>
-					<key>LCID</key>
-					<integer>1033</integer>
-				</dict>
-				<key>/Applications/Microsoft Word.app</key>
-				<dict>
-					<key>Application ID</key>
-					<string>MSWD15</string>
-					<key>LCID</key>
-					<integer>1033</integer>
-				</dict>
-				<key>/Library/Application Support/Microsoft/MAU2.0/Microsoft AutoUpdate.app</key>
-				<dict>
-					<key>Application ID</key>
-					<string>MSau02</string>
-					<key>LCID</key>
-					<integer>1033</integer>
-				</dict>
-				<key>/Library/Application Support/Microsoft/MERP2.0/Microsoft Error Reporting.app</key>
-				<dict>
-					<key>Application ID</key>
-					<string>Merp2</string>
-					<key>LCID</key>
-					<integer>1033</integer>
-				</dict>
-			</dict>
-			
 			<key>HowToCheck</key>
 			<string>Manual</string>
-			
-			<key>LastUpdate</key>
-			<date>2001-01-01T00:00:00Z</date>
-			
-			<key>WhenToCheck</key>
-			<integer>2</integer>
-			
-		</dict>				
-			
-		<dict>		
-			<key>PayloadType</key>
-			<string>com.microsoft.Office365ServiceV2</string>
+			<key>PayloadDisplayName</key>
+			<string>Microsoft AutoUpdate</string>
 			<key>PayloadIdentifier</key>
-			<string>ca.ecuad.mactech.OfficePrefs.7BBDCAC1-FC2C-4BD9-81C0-455B78C226C9</string>
+			<string>com.microsoft.autoupdate2</string>
+			<key>PayloadType</key>
+			<string>com.microsoft.autoupdate2</string>
 			<key>PayloadUUID</key>
-			<string>D2E9806B-2FE4-4570-B2EE-B0DC0404E188</string>	
+			<string>ADCBCEB5-C678-40BA-9ECC-FD4AB33FCED0</string>
 			<key>PayloadVersion</key>
 			<integer>1</integer>
-			<key>PayloadEnabled</key>
-			<true/>
-
-			<key>SendAllTelemetryEnabled</key>
+			<key>StartDaemonOnAppLaunch</key>
 			<false/>
-			
-		</dict>	
-			
+		</dict>
+		<dict>
+			<key>PayloadDescription</key>
+			<string></string>
+			<key>PayloadDisplayName</key>
+			<string>Privacy Preferences Policy Control</string>
+			<key>PayloadIdentifier</key>
+			<string>AB155D48-5F47-4E46-B50D-F6F0C51176BF</string>
+			<key>PayloadOrganization</key>
+			<string>Microsoft Corporation</string>
+			<key>PayloadType</key>
+			<string>com.apple.TCC.configuration-profile-policy</string>
+			<key>PayloadUUID</key>
+			<string>37C73D72-0C7B-4FAD-AEB7-2835CE7E3DC8</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>Services</key>
+			<dict>
+				<key>AppleEvents</key>
+				<array>
+					<dict>
+						<key>AEReceiverCodeRequirement</key>
+						<string>identifier "com.microsoft.Powerpoint" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+						<key>AEReceiverIdentifier</key>
+						<string>com.microsoft.Powerpoint</string>
+						<key>AEReceiverIdentifierType</key>
+						<string>bundleID</string>
+						<key>Allowed</key>
+						<true/>
+						<key>CodeRequirement</key>
+						<string>anchor apple generic and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = JQ525L2MZD)</string>
+						<key>Comment</key>
+						<string>Allow Adobe Acrobat to send AppleEvents control to Microsoft PowerPoint</string>
+						<key>Identifier</key>
+						<string>com.adobe.Acrobat.Pro</string>
+						<key>IdentifierType</key>
+						<string>bundleID</string>
+						<key>StaticCode</key>
+						<false/>
+					</dict>
+				</array>
+				<key>SystemPolicyDesktopFolder</key>
+				<array>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Excel" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Excel</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Powerpoint" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Powerpoint</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Word" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Word</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+				</array>	
+				<key>SystemPolicyDocumentsFolder</key>
+				<array>
+					<dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Excel" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Excel</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+					<dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Powerpoint" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Powerpoint</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Word" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Word</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+				</array>	
+				<key>SystemPolicyDownloadsFolder</key>
+				<array>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Excel" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Excel</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Powerpoint" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Powerpoint</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Word" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Word</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+				</array>
+				<key>SystemPolicyNetworkVolumes</key>
+				<array>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Excel" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Excel</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Powerpoint" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Powerpoint</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Word" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Word</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+				</array>
+				<key>SystemPolicyRemovableVolumes</key>	
+				<array>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Excel" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Excel</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Powerpoint" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Powerpoint</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+                    <dict>
+                        <key>Allowed</key>
+                        <true/>
+                        <key>CodeRequirement</key>
+                        <string>identifier "com.microsoft.Word" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = UBF8T346G9</string>
+                        <key>Comment</key>
+                        <string></string>
+                        <key>Identifier</key>
+                        <string>com.microsoft.Word</string>
+                        <key>IdentifierType</key>
+                        <string>bundleID</string>
+                        <key>StaticCode</key>
+                        <false/>
+                    </dict>
+				</array>
+			</dict>
+		</dict>
 	</array>
+	<key>PayloadDisplayName</key>
+	<string>OfficePrefs</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.profiles.OfficePrefs</string>
+	<key>PayloadOrganization</key>
+	<string>ExampleOrganization</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>1B6788AF-F003-4B66-A5E8-0C185A2D24F1</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
 </dict>
 </plist>
