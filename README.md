@@ -10,7 +10,7 @@ All profiles are fully genericized and ready to adapt to your environment. Repla
 
 Profiles are organized into four categories based on deployment scope and device context.
 
-### Apps (29 profiles)
+### Apps (53 profiles)
 
 Per-application preference management and TCC/PPPC (Privacy Preferences Policy Control) permissions. Each profile targets a specific application's preference domain and, where required, grants privacy access such as Full Disk Access, Accessibility, or Screen Capture.
 
@@ -18,34 +18,58 @@ Deploy these to any Mac that runs the corresponding application.
 
 | Profile | Description |
 |---------|-------------|
+| AbletonLivePrefs | Ableton Live music production preferences |
 | AcrobatPrefs | Adobe Acrobat preferences and update behavior |
 | AcrobatReaderPrefs | Adobe Acrobat Reader preferences and update behavior |
+| AirMediaPrefs | Crestron AirMedia wireless display preferences and TCC |
 | AppStorePrefs | Mac App Store automatic update settings |
+| ArduinoPrefs | Arduino IDE preferences and TCC |
+| AstropadStudioPrefs | Astropad Studio drawing tablet preferences and TCC |
+| AudacityPrefs | Audacity audio editor preferences |
+| BBEditPrefs | BBEdit text editor preferences and TCC |
+| BlenderPrefs | Blender 3D modeling preferences |
 | BooksPrefs | Apple Books preferences |
 | CalendarPrefs | Apple Calendar preferences |
 | ChromePrefs | Google Chrome browser policy and preferences |
 | CompressorPrefs | Apple Compressor preferences |
+| CreativeCloudSDLPrefs | Adobe Creative Cloud Shared Device Licensing preferences |
 | DefenderPrefs | Microsoft Defender: kernel/system extensions, web content filter, notifications, service management, TCC, and app configuration |
+| DetectXPrefs | DetectX Swift system diagnostic preferences |
 | FetchPrefs | Fetch FTP client preferences |
 | FinalCutPrefs | Apple Final Cut Pro preferences |
+| HarmonyPrefs | Toon Boom Harmony animation preferences and TCC |
+| HomePrefs | Apple Home preferences |
+| HuionPrefs | Huion drawing tablet TCC permissions |
+| IINAPrefs | IINA video player preferences |
+| ImageCapturePrefs | Apple Image Capture preferences |
 | iMoviePrefs | Apple iMovie preferences |
 | KeynotePrefs | Apple Keynote preferences |
+| LingonPrefs | Lingon launchd editor preferences |
+| LogicProPrefs | Apple Logic Pro preferences |
 | MailPrefs | Apple Mail preferences |
 | MalwarebytesPrefs | Malwarebytes endpoint protection preferences |
+| ManagedPythonPrefs | Managed Python runtime preferences and TCC |
+| MaxPrefs | Cycling '74 Max audio/visual programming preferences |
 | MotionPrefs | Apple Motion preferences |
 | NewsPrefs | Apple News preferences |
 | NumbersPrefs | Apple Numbers preferences |
 | OfficePrefs | Microsoft Office suite (Word, Excel, PowerPoint, OneNote, Outlook, AutoUpdate) and TCC |
+| OmniDiskPrefs | OmniDiskSweeper preferences |
 | OneDrivePrefs | Microsoft OneDrive sync client preferences |
+| OpenTabletPrefs | OpenTabletDriver TCC permissions |
 | OutlookPrefs | Microsoft Outlook standalone preferences |
 | OutsetPrefs | Outset (open-source boot/login script runner) preferences and TCC |
 | PagesPrefs | Apple Pages preferences |
+| PCoIPrefs | Parallels Client preferences |
 | PreviewPrefs | Apple Preview preferences |
+| RedcineXProPrefs | RED Digital Cinema REDCINE-X PRO preferences |
 | ScriptsMenuPrefs | macOS Scripts menu preferences |
+| SilverfastPrefs | SilverFast scanner software preferences |
 | TeamsPrefs | Microsoft Teams preferences |
 | TerminalPrefs | macOS Terminal preferences |
 | TextEditPrefs | Apple TextEdit preferences |
 | VLCprefs | VLC media player preferences |
+| WacomPrefs | Wacom drawing tablet TCC permissions |
 | ZoomPrefs | Zoom video conferencing preferences and TCC |
 
 ### Assigned (11 profiles)
