@@ -30,7 +30,7 @@
 	<key>PayloadDisplayName</key>
 	<string>SetupAssistant</string>
 	<key>PayloadIdentifier</key>
-	<string>com.example.profiles.AssignedSetupAssistant</string>
+	<string>com.example.profiles.SetupAssistant</string>
 	<key>PayloadOrganization</key>
 	<string>ExampleOrganization</string>
 	<key>PayloadRemovalDisallowed</key>
