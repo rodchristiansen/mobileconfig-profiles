@@ -72,24 +72,6 @@
 				<array>
 					<dict>
 						<key>AEReceiverCodeRequirement</key>
-						<string>identifier "com.apple.systemevents" and anchor apple</string>
-						<key>AEReceiverIdentifier</key>
-						<string>com.apple.systemevents</string>
-						<key>AEReceiverIdentifierType</key>
-						<string>bundleID</string>
-						<key>Authorization</key>
-						<string>Allow</string>
-						<key>CodeRequirement</key>
-						<string>identifier "com.apple.osascript" and anchor apple</string>
-						<key>Comment</key>
-						<string></string>
-						<key>Identifier</key>
-						<string>/usr/bin/osascript</string>
-						<key>IdentifierType</key>
-						<string>path</string>
-					</dict>
-					<dict>
-						<key>AEReceiverCodeRequirement</key>
 						<string>identifier "com.apple.QuickTimePlayerX" and anchor apple</string>
 						<key>AEReceiverIdentifier</key>
 						<string>com.apple.QuickTimePlayerX</string>
@@ -286,18 +268,6 @@
 						<string></string>
 						<key>Identifier</key>
 						<string>com.adobe.HDInstall</string>
-						<key>IdentifierType</key>
-						<string>bundleID</string>
-					</dict>
-					<dict>
-						<key>Allowed</key>
-						<true/>
-						<key>CodeRequirement</key>
-						<string>identifier "com.apple.Terminal" and anchor apple</string>
-						<key>Comment</key>
-						<string></string>
-						<key>Identifier</key>
-						<string>com.apple.Terminal</string>
 						<key>IdentifierType</key>
 						<string>bundleID</string>
 					</dict>
@@ -2421,23 +2391,6 @@
 						<string></string>
 						<key>Identifier</key>
 						<string>com.apple.iWork.Keynote</string>
-						<key>IdentifierType</key>
-						<string>bundleID</string>
-						<key>StaticCode</key>
-						<false/>
-					</dict>
-				</array>
-				<key>SystemPolicySysAdminFiles</key>
-				<array>
-					<dict>
-						<key>Allowed</key>
-						<true/>
-						<key>CodeRequirement</key>
-						<string>identifier "com.apple.Terminal" and anchor apple</string>
-						<key>Comment</key>
-						<string>Allow Terminal to administer the computer (required for kickstart)</string>
-						<key>Identifier</key>
-						<string>com.apple.Terminal</string>
 						<key>IdentifierType</key>
 						<string>bundleID</string>
 						<key>StaticCode</key>
