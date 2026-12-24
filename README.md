@@ -72,7 +72,7 @@ Deploy these to any Mac that runs the corresponding application.
 | WacomPrefs | Wacom drawing tablet TCC permissions |
 | ZoomPrefs | Zoom video conferencing preferences and TCC |
 
-### Assigned (11 profiles)
+### Assigned (10 profiles)
 
 Profiles for one-to-one (1:1) devices where a single user is permanently associated with the Mac. These configure identity, authentication, disk encryption, enrollment behavior, and user experience tuned for personal device ownership.
 
@@ -129,12 +129,13 @@ Profiles for multi-user devices (labs, kiosks, shared workstations) where many u
 | SharedSystemSettings | Comprehensive System Settings restrictions: disable account modification, Siri, Time Machine, biometric unlock, wallpaper changes, Universal Control, and more |
 | SharedWallpaper | Locked wallpaper using a built-in system image |
 
-### System (9 profiles)
+### System (10 profiles)
 
 Universal profiles applied to all managed Macs regardless of assignment model. These handle operating system behavior, security policy, network configuration, and baseline preferences.
 
 | Profile | Description |
 |---------|-------------|
+| DisableDownloadQuarantine | Lowers security: downloaded files are not quarantined, so Gatekeeper does not check them |
 | DiagnosticData | Apple diagnostic and usage data submission settings |
 | ExtensionsAllowList | Allowed kernel and system extensions by team identifier |
 | GlobalPrefs | Global macOS preferences (locale, units, date format, sidebar icon size) |
