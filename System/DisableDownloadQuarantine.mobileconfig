@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key>
+			<string>com.apple.LaunchServices</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.profiles.GlobalPrefs.A4B629B7-B56C-4065-B043-1F6A13070D42</string>
+			<key>PayloadUUID</key>
+			<string>71AFB355-8D09-49CC-85EC-124B126AAAA5</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>PayloadEnabled</key>
+			<true/>						
+			
+			<key>LSQuarantine</key>
+			<false/>
+
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Turns off quarantine for downloaded files, so Gatekeeper does not check them. Lowers security: assign only where you mean it.</string>
+	<key>PayloadDisplayName</key>
+	<string>DisableDownloadQuarantine</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.profiles.DisableDownloadQuarantine</string>
+	<key>PayloadOrganization</key>
+	<string>ExampleOrganization</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>D73CF996-6E71-4A3A-BE5E-5AF1AF79C78C</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>

@@ -129,12 +129,14 @@ Profiles for multi-user devices (labs, kiosks, shared workstations) where many u
 | SharedSystemSettings | Comprehensive System Settings restrictions: disable account modification, Siri, Time Machine, biometric unlock, wallpaper changes, Universal Control, and more |
 | SharedWallpaper | Locked wallpaper using a built-in system image |
 
-### System (9 profiles)
+### System (11 profiles)
 
 Universal profiles applied to all managed Macs regardless of assignment model. These handle operating system behavior, security policy, network configuration, and baseline preferences.
 
 | Profile | Description |
 |---------|-------------|
+| AllowTerminalFullDiskAccessAndScriptControl | Lowers security, IT machines only: Terminal gets full disk access and admin file access, and any `osascript` may control System Events, without a prompt |
+| DisableDownloadQuarantine | Lowers security: downloaded files are not quarantined, so Gatekeeper does not check them |
 | DiagnosticData | Apple diagnostic and usage data submission settings |
 | ExtensionsAllowList | Allowed kernel and system extensions by team identifier |
 | GlobalPrefs | Global macOS preferences (locale, units, date format, sidebar icon size) |

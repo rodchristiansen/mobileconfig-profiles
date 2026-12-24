@@ -114,22 +114,6 @@
 		
 		<dict>
 			<key>PayloadType</key>
-			<string>com.apple.LaunchServices</string>
-			<key>PayloadIdentifier</key>
-			<string>com.example.profiles.GlobalPrefs.A4B629B7-B56C-4065-B043-1F6A13070D42</string>
-			<key>PayloadUUID</key>
-			<string>71AFB355-8D09-49CC-85EC-124B126AAAA5</string>
-			<key>PayloadVersion</key>
-			<integer>1</integer>
-			<key>PayloadEnabled</key>
-			<true/>						
-			
-			<key>LSQuarantine</key>
-			<false/>
-
-		</dict>
-		<dict>
-			<key>PayloadType</key>
 			<string>com.apple.desktopservices</string>
 			<key>PayloadIdentifier</key>
 			<string>com.example.profiles.GlobalPrefs.1777D924-1B6C-41C8-B504-E6BEEC381E68</string>
